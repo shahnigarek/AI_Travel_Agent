@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destinations - TravelX</title>
+    <link rel="stylesheet" href="assets/css/desstyle.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+
+<!-- TOPBAR -->
+<div class="topbar">
+    <div class="topbar-left">
+        <a href="tel:+17632275032" class="topbar-contact">
+            <i class='bx bx-phone'></i>
+            <span>+1 763-227-5032</span>
+        </a>
+        
+        <a href="mailto:info@example.com" class="topbar-contact">
+            <i class='bx bx-envelope'></i>
+            <span>info@example.com</span>
+        </a>
+    </div>
+
+    <div class="topbar-right">
+        <a href="https://instagram.com" target="_blank" class="social-icon">
+            <i class='bx bxl-instagram'></i>
+        </a>
+        <a href="https://facebook.com" target="_blank" class="social-icon">
+            <i class='bx bxl-facebook'></i>
+        </a>
+        <a href="https://twitter.com" target="_blank" class="social-icon">
+            <i class='bx bxl-twitter'></i>
+        </a>
+        <a href="https://dribbble.com" target="_blank" class="social-icon">
+            <i class='bx bxl-dribbble'></i>
+        </a>
+    </div>
+</div>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <div class="nav-container">
+        <div class="logo">
+            <a href="home.html"><img src="images/logo1.png"></a>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="home.html">Home</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="about.html">About us</a></li>
+            <li><a href="contact.html">Contact us</a></li>
+        </ul>
+
+        <a href="#" class="ask-ai-btn">ASK AI</a>
+    </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+    <h1>Destinations</h1>
+    <p class="breadcrumb"><a href="home.html">Home</a> › <span>Destinations</span></p>
+</section>
+
+<!-- MAIN CONTENT -->
+<section class="page">
+
+    <!-- LEFT SIDE -->
+    <div class="left-content">
+        <h2>Showing 1 - 6 of 20 Results</h2>
+
+        <div class="tour-grid">
+            <!-- Cards will be inserted here by JavaScript -->
+        </div>
+
+        <!-- Pagination -->
+        <div class="pagination">
+            <!-- Pagination will be inserted here by JavaScript -->
+        </div>
+    </div>
+
+    <!-- RIGHT SIDEBAR -->
+    <div class="sidebar">
+        <div class="glass-card">
+            <h3>Search Tours</h3>
+            <div class="search-glass">
+                <input type="text" placeholder="Search tours...">
+                <button>Search</button>
+            </div>
+        </div>
+
+        <div class="glass-card">
+            <h3>Price Range</h3>
+            <div class="range-slider" id="priceRange">
+                <input type="range" id="minRange" min="0" max="1000" value="0">
+                <input type="range" id="maxRange" min="0" max="1000" value="1000">
+                <div class="slider-track"></div>
+            </div>
+            <div class="range-values">
+                <span id="minRangeValue">$0</span>
+                <span id="maxRangeValue">$1000</span>
+            </div>
+        </div>
+
+        <div class="glass-card">
+            <h3>Duration</h3>
+            <div class="filter-pill">
+                <input type="checkbox" id="dur-0-24">
+                <label for="dur-0-24">0-24 Hours</label>
+            </div>
+            <div class="filter-pill">
+                <input type="checkbox" id="dur-1-2">
+                <label for="dur-1-2">1-2 Days</label>
+            </div>
+            <div class="filter-pill">
+                <input type="checkbox" id="dur-3-4">
+                <label for="dur-3-4">3-4 Days</label>
+            </div>
+            <div class="filter-pill">
+                <input type="checkbox" id="dur-5-6">
+                <label for="dur-5-6">5-6 Days</label>
+            </div>
+            <div class="filter-pill">
+                <input type="checkbox" id="dur-7plus">
+                <label for="dur-7plus">7+ Days</label>
+            </div>
+        </div>
+
+        <div class="glass-card">
+            <h3>Categories</h3>
+            <div class="filter-pill">
+                <input type="checkbox" id="cat-adventure">
+                <label for="cat-adventure">Adventure Tour</label>
+            </div>
+            <div class="filter-pill">
+                <input type="checkbox" id="cat-luxury">
+                <label for="cat-luxury">Luxury Tour</label>
+            </div>
+            <div class="filter-pill">
+                <input type="checkbox" id="cat-village">
+                <label for="cat-village">Village Tour</label>
+            </div>
+            <div class="filter-pill">
+                <input type="checkbox" id="cat-family">
+                <label for="cat-family">Family Tour</label>
+            </div>
+            <div class="filter-pill">
+                <input type="checkbox" id="cat-couple">
+                <label for="cat-couple">Couple Tour</label>
+            </div>
+        </div>
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+<div class="footer-area">
+    <div class="footer-columns">
+        <div class="footer-col">
+            <img src="images/logo-2.png" alt="Logo">
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Aliquid <br>maxime aut ut voluptate dolorum nisi ducimus ratione.</p>
+            <p class="footer-follow">Follow Us: </p>
+            <div class="footer-social-icons">
+                <a href="https://facebook.com" target="_blank">
+                    <span><i class='bx bxl-facebook'></i></span>
+                </a>
+                <a href="https://instagram.com" target="_blank">
+                    <span><i class='bx bxl-instagram'></i></span>
+                </a>
+                <a href="https://twitter.com" target="_blank">
+                    <span><i class='bx bxl-twitter'></i></span>
+                </a>
+                <a href="https://dribbble.com" target="_blank">
+                    <span><i class='bx bxl-dribbble'></i></span>
+                </a>
+            </div>
+        </div>
+
+        <div class="footer-col">
+            <h5>Contact Us</h5>
+            <div class="contact-box">
+                <span><i class='bx bx-phone'></i></span>
+                <div>
+                    <p>+01852-1265122</p>
+                    <p>+01852-1265123</p>
+                </div>
+            </div>
+            <div class="contact-box">
+                <span><i class='bx bx-mail-send'></i></span>
+                <div>
+                    <p class="email">info.example@mail.ru</p>
+                    <p class="email">info.example@gmail.com</p>
+                </div>
+            </div>
+            <div class="contact-box">
+                <span><i class='bx bx-location-plus'></i></span>
+                <div>
+                    <p>2752 Willison Street, Eagan, United States</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-col">
+            <h5>Support</h5>
+            <ul>
+                <li><a href="contact.html">Contact us</a></li>
+                <li><a href="about.html">About us</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="copyrigth-area">
+        <p>Copyright 2025 <a href="#">TourX</a></p>
+    </div>
+</div>
+
+<!-- AI Modal -->
+<div class="ai-modal-overlay" id="aiModal">
+    <div class="ai-modal">
+        <div class="ai-modal-header">
+            <h2>
+                <div class="ai-icon">🤖</div>
+                AI Travel Assistant
+            </h2>
+            <button class="close-modal" id="closeModal">×</button>
+        </div>
+
+        <div class="ai-chat-area" id="aiChatBox">
+            <div class="chat-message ai-message">
+                <div class="message-avatar ai-avatar">🤖</div>
+                <div class="message-content">
+                    <p>Hello! I'm your AI travel assistant. Tell me what kind of trip you're looking for, and I'll help you find the perfect destination!</p>
+                    <p style="margin-top: 10px; font-size: 13px; color: #666;">Try asking: "I want a romantic getaway" or "Show me adventure tours"</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="ai-input-area">
+            <input 
+                type="text" 
+                class="ai-input" 
+                id="aiUserInput" 
+                placeholder="Ask me anything about tours..."
+                autocomplete="off"
+            >
+            <button class="send-btn" id="aiSendBtn">
+                <span>➤</span>
+            </button>
+        </div>
+    </div>
+</div>
+<script src="js/config.js"></script>
+<script src="js/pagination.js"></script>
+
+</body>
+<html>

@@ -1,0 +1,679 @@
+<!doctype html>
+<html lang="en">
+<head>
+<title>TourX - Tours and Travel HTML5 Template</title>
+
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- wow css -->
+    <link rel="stylesheet" href="assets/css/animate.css">
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <!-- Boxicons CSS -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <!-- Owl Carousel CSS -->
+    <link rel="stylesheet" href="assets/css/owl.carousel.min.css">
+    <!-- Custom CSS -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+
+</head>
+<body>
+<!--Topbar start-->
+  <div class="topbar-area">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-6 col-md-6">
+                <div class="topbar-contact">
+                    <ul>
+                        <li><i class='bx bxs-phone'></i><a href="">+1 763-227-5032</a></li>
+                        <li><i class='bx bxs-envelope'></i><a href="">info.example@gmail.com</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="col-lg-6 col-md-6" style="place-items:flex-end;">
+                <div class="topbar-social ">
+                    <ul>
+                        <li><a href=""><i class='bx bxl-instagram'></i></a></li>
+                        <li><a href=""><i class='bx bxl-facebook'></i></a></li>
+                        <li><a href=""><i class='bx bxl-twitter'></i></a></li>
+                        <li><a href=""><i class='bx bxl-whatsapp'></i></a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+ <!--Topbar end-->
+    <!-- Navbar start -->
+    <header>
+       <div class="header-area">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-4 col-md-12">
+                <div class="navbar-wrap">
+                    <div class="logo">
+                        <a href="home.html">
+                            <img src="assets/images/logo.png" alt="">
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-8 col-md-10">
+                <nav class="main-nav ">
+                    <ul>
+                        <li>
+                            <a href="home.html">Home</a>
+                        </li>
+                        <li><a href="destinations.html">Destinations</a></li>
+                        <li><a href="about.html">About us</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </div>
+</div>
+    </header>
+     <!-- Navbar end -->
+
+    <!-- main banner area 2 start-->
+    <div class="main-banner-2"  style="background-image: url('assets/images/hero1.jpg')" >
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12 col-md-12 col-sm-12">
+                    <div class="main-banner-content-2">
+                        <h2>Amazing Tour In <br>
+                            <span class="element">Hampshire</span></h2>
+                        <h3>7 Days, 8 Night Tour</h3>
+                    </div>
+                </div>
+            </div>
+            <div class="find-form-2">
+    <form class="findfrom-wrapper" id="searchForm">
+        <div class="row">
+            <div class="col-lg-3">
+                <input type="text" id="locationInput" placeholder="Where To...">
+            </div>
+            <div class="col-lg-3">
+    <div class="duration-input">
+        <select id="durationSelect">
+            <option value="">Duration</option>
+            <option value="3">3 Days</option>
+            <option value="4">4 Days</option>
+            <option value="5">5 Days</option>
+            <option value="6">6 Days</option>
+            <option value="7">7 Days</option>
+            <option value="8">8 Days</option>
+            <option value="9">9 Days</option>
+            <option value="10">10 Days</option>
+            <option value="11">11 Days</option>
+            <option value="12">12 Days</option>
+            <option value="13">13 Days</option>
+            <option value="14">14 Days</option>
+        </select>
+        <i class='bx bx-time'></i>
+    </div>
+</div>
+            <div class="col-lg-3">
+                <div class="custom-select">
+                    <select id="travelTypeSelect">
+                      <option value="0">Travel Type</option>
+                      <option value="1">City Tours</option>
+                      <option value="2">Vacation Tours</option>
+                      <option value="3">Couple Tours</option>
+                      <option value="4">Adventure Tours</option>
+                      <option value="5">Group Tours</option>
+                    </select>
+                </div>
+            </div>
+            <div class="col-lg-3">
+                <div class="find-btn">
+                    <a href="#" id="findNowBtn" class="btn-second"><i class='bx bx-search-alt'></i> Find now</a>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </form>
+</div>
+
+ <div id="searchResults" class="search-results-container"></div>
+        </div>
+    </div>
+    <!-- main banner area 2 end -->
+    
+    <!-- Offer area start -->
+   <div class="offer-area pt-120">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-12 col-md-12 col-sm-12">
+                <div class="section-head pb-30">
+                    <h5>Special offer</h5>
+                    <h2>Our Most Popular And Best Adventures</h2>
+                </div>
+            </div>
+        </div>
+        <div class="offer-slider dark-nav owl-carousel">
+            <div class="offer-card" data-offer-id="1">
+                <div class="offer-thumb">
+                    <img src="assets/images/offer-1.png" alt="" class="img-fluid">
+                </div>
+                <div class="offer-details">
+                    <div class="offer-info">
+                        <h5><i class="flaticon-calendar"></i>5 Days/6 night</h5>
+                        <ul class="offer-rating">
+                            <li><i class='bx bxs-star'></i></li>
+                            <li><i class='bx bxs-star'></i></li>
+                            <li><i class='bx bxs-star'></i></li>
+                            <li><i class='bx bxs-star'></i></li>
+                            <li><i class='bx bxs-star'></i></li>
+                        </ul>
+                    </div>
+                    <h3>
+                        <i class="flaticon-arrival"></i>
+                        Paris Hill Tour
+                    </h3>
+                    <strong>$150 <span>$200</span></strong>
+                </div>
+            </div>
+            <div class="offer-card" data-offer-id="2">
+                <div class="offer-thumb">
+                    <img src="assets/images/offer-2.png" alt="" class="img-fluid">
+                </div>
+                <div class="offer-details">
+                    <div class="offer-info">
+                        <h5><i class="flaticon-calendar"></i>5 Days/6 night</h5>
+                        <ul class="offer-rating">
+                            <li><i class='bx bxs-star'></i></li>
+                            <li><i class='bx bxs-star'></i></li>
+                            <li><i class='bx bxs-star'></i></li>
+                            <li><i class='bx bxs-star'></i></li>
+                            <li><i class='bx bxs-star'></i></li>
+                        </ul>
+                    </div>
+                    <h3><i class="flaticon-arrival"></i>
+                        Lake Garda, Spain
+                    </h3>
+                    <strong>$170 <span>$200</span></strong>
+                </div>
+            </div>
+            <div class="offer-card" data-offer-id="5">
+                <div class="offer-thumb">
+                    <img src="assets/images/offer-3.png" alt="" class="img-fluid">
+                </div>
+                <div class="offer-details">
+                    <div class="offer-info">
+                        <h5><i class="flaticon-calendar"></i>5 Days/6 night</h5>
+                        <ul class="offer-rating">
+                            <li><i class='bx bxs-star'></i></li>
+                            <li><i class='bx bxs-star'></i></li>
+                            <li><i class='bx bxs-star'></i></li>
+                            <li><i class='bx bxs-star'></i></li>
+                            <li><i class='bx bxs-star'></i></li>
+                        </ul>
+                    </div>
+                    <h3><i class="flaticon-arrival"></i>
+                        French Riviera, France
+                    </h3>
+                    <strong>$150 <span>$200</span></strong>
+                </div>
+            </div>
+            <div class="offer-card" data-offer-id="1">
+                <div class="offer-thumb">
+                    <img src="assets/images/offer-1.png" alt="" class="img-fluid">
+                </div>
+                <div class="offer-details">
+                    <div class="offer-info">
+                        <h5><i class="flaticon-calendar"></i>5 Days/6 night</h5>
+                        <ul class="offer-rating">
+                            <li><i class='bx bxs-star'></i></li>
+                            <li><i class='bx bxs-star'></i></li>
+                            <li><i class='bx bxs-star'></i></li>
+                            <li><i class='bx bxs-star'></i></li>
+                            <li><i class='bx bxs-star'></i></li>
+                        </ul>
+                    </div>
+                    <h3><i class="flaticon-arrival"></i>
+                        Paris Hill Tour
+                    </h3>
+                    <strong>$150 <span>$200</span></strong>
+                </div>
+            </div>
+            <div class="offer-card" data-offer-id="2">
+                <div class="offer-thumb">
+                    <img src="assets/images/offer-2.png" alt="" class="img-fluid">
+                </div>
+                <div class="offer-details">
+                    <div class="offer-info">
+                        <h5><i class="flaticon-calendar"></i>5 Days/6 night</h5>
+                        <ul class="offer-rating">
+                            <li><i class='bx bxs-star'></i></li>
+                            <li><i class='bx bxs-star'></i></li>
+                            <li><i class='bx bxs-star'></i></li>
+                            <li><i class='bx bxs-star'></i></li>
+                            <li><i class='bx bxs-star'></i></li>
+                        </ul>
+                    </div>
+                    <h3><i class="flaticon-arrival"></i>
+                        Lake Garda, Spain
+                    </h3>
+                    <strong>$170 <span>$200</span></strong>
+                </div>
+            </div>
+            <div class="offer-card" data-offer-id="5">
+                <div class="offer-thumb">
+                    <img src="assets/images/offer-3.png" alt="" class="img-fluid">
+                </div>
+                <div class="offer-details">
+                    <div class="offer-info">
+                        <h5><i class="flaticon-calendar"></i>5 Days/6 night</h5>
+                        <ul class="offer-rating">
+                            <li><i class='bx bxs-star'></i></li>
+                            <li><i class='bx bxs-star'></i></li>
+                            <li><i class='bx bxs-star'></i></li>
+                            <li><i class='bx bxs-star'></i></li>
+                            <li><i class='bx bxs-star'></i></li>
+                        </ul>
+                    </div>
+                    <h3><i class="flaticon-arrival"></i>
+                        French Riviera, France
+                    </h3>
+                    <strong>$150 <span>$200</span></strong>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+    <!-- Offer area end -->
+
+    <!-- Package  area start -->
+   <div class="package-area pt-90">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-12 col-md-12 col-sm-12">
+                <div class="section-head pb-45">
+                    <h5>Choose Your Package</h5>
+                    <h2>Select Your best Package For Your Travel</h2>
+                </div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-lg-4 col-md-6 col-sm-6 wow fadeInUp animated" data-wow-duration="1500ms" data-wow-delay="0ms">
+                <div class="package-card">
+                    <div class="package-thumb">
+                        <img src="assets/images/p-1.png" alt="" class="img-fluid">
+                    </div>
+                    <div class="package-details">
+                        <div class="package-info">
+                            <h5><span>$180</span>/Per Person</h5>
+                            <h5><i class="flaticon-calendar"></i>5 Days/6 night</h5>
+                        </div>
+                        <h3><i class="flaticon-arrival"></i>
+                            Paris Hill Tour
+                        </h3>
+                        <div class="package-rating">
+                           <strong><i class='bx bxs-star'></i><span>8K+</span> Rating</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6 col-sm-6 wow fadeInUp animated" data-wow-duration="1500ms" data-wow-delay="300ms">
+                <div class="package-card">
+                    <div class="package-thumb">
+                        <img src="assets/images/p-2.png" alt="" class="img-fluid">
+                    </div>
+                    <div class="package-details">
+                        <div class="package-info">
+                            <h5><span>$280</span>/Per Person</h5>
+                            <h5><i class="flaticon-calendar"></i>5 Days/6 night</h5>
+                        </div>
+                        <h3><i class="flaticon-arrival"></i>
+                            Lake Garda, Italy
+                        </h3>
+                        <div class="package-rating">
+                           <strong><i class='bx bxs-star'></i><span>8K+</span> Rating</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6 col-sm-6 wow fadeInUp animated" data-wow-duration="1500ms" data-wow-delay="600ms">
+                <div class="package-card">
+                    <div class="package-thumb">
+                        <img src="assets/images/p-3.png" alt="" class="img-fluid">
+                    </div>
+                    <div class="package-details">
+                        <div class="package-info">
+                            <h5><span>$120</span>/Per Person</h5>
+                            <h5><i class="flaticon-calendar"></i>5 Days/6 night</h5>
+                        </div>
+                        <h3><i class="flaticon-arrival"></i>
+                            Mount Etna, Italy
+                        </h3>
+                        <div class="package-rating">
+                           <strong><i class='bx bxs-star'></i><span>8K+</span> Rating</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6 col-sm-6 wow fadeInUp animated" data-wow-duration="1500ms" data-wow-delay="0ms">
+                <div class="package-card">
+                    <div class="package-thumb">
+                        <img src="assets/images/p-4.png" alt="" class="img-fluid">
+                    </div>
+                    <div class="package-details">
+                        <div class="package-info">
+                            <h5><span>$300</span>/Per Person</h5>
+                            <h5><i class="flaticon-calendar"></i>5 Days/6 night</h5>
+                        </div>
+                        <h3><i class="flaticon-arrival"></i>
+                            Amalfi Costa, Italy
+                        </h3>
+                        <div class="package-rating">
+                           <strong><i class='bx bxs-star'></i><span>8K+</span> Rating</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6 col-sm-6 wow fadeInUp animated" data-wow-duration="1500ms" data-wow-delay="300ms">
+                <div class="package-card">
+                    <div class="package-thumb">
+                        <img src="assets/images/p-5.png" alt="" class="img-fluid">
+                    </div>
+                    <div class="package-details">
+                        <div class="package-info">
+                            <h5><span>$240</span>/Per Person</h5>
+                            <h5><i class="flaticon-calendar"></i>5 Days/6 night</h5>
+                        </div>
+                        <h3><i class="flaticon-arrival"></i>
+                            French Riviera, France
+                        </h3>
+                        <div class="package-rating">
+                           <strong><i class='bx bxs-star'></i><span>8K+</span> Rating</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6 col-sm-6 wow fadeInUp animated" data-wow-duration="1500ms" data-wow-delay="600ms">
+                <div class="package-card">
+                    <div class="package-thumb">
+                        <img src="assets/images/p-6.png" alt="" class="img-fluid">
+                    </div>
+                    <div class="package-details">
+                        <div class="package-info">
+                            <h5><span>$145</span>/Per Person</h5>
+                            <h5><i class="flaticon-calendar"></i>5 Days/6 night</h5>
+                        </div>
+                        <h3><i class="flaticon-arrival"></i>
+                            Lake Geneva, France
+                        </h3>
+                        <div class="package-rating">
+                           <strong><i class='bx bxs-star'></i><span>8K+</span> Rating</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+     <!-- Package  area end  -->    
+
+    <!-- Review area start -->
+    <div class="review-area mt-120">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12 col-md-12 col-sm-12">
+                    <div class="section-head pb-40">
+                        <h5>Our Traveller Say</h5>
+                        <h2>What Our Traveller Say About Tours</h2>
+                    </div>
+                </div>
+            </div>
+            <div class="review-slider owl-carousel">
+                <div class="review-card ">
+                    <div class="reviewer-img">
+                        <img src="assets/images/reviewer-1.png" alt="" class="img-fluid">
+                    </div>
+                    <div class="reviewer-info">
+                        <h3>Dina Jems</h3>
+                        <h5>Traveller</h5>
+                        <p>Fusce aliquam luctus est, eget tincidunt velit scelerisque rhoncus. Aliquam lacinia ipsum ornare, porttitor risus nec, 
+                            mattis mauris. </p>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="reviewer-img">
+                        <img src="assets/images/reviewer-2.png" alt="" class="img-fluid">
+                    </div>
+                    <div class="reviewer-info">
+                        <h3>Jahid Hassan</h3>
+                        <h5>Traveller</h5>
+                        <p>Fusce aliquam luctus est, eget tincidunt velit scelerisque rhoncus. Aliquam lacinia ipsum ornare, porttitor risus nec, 
+                            mattis mauris. </p>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="reviewer-img">
+                        <img src="assets/images/reviewer-3.png" alt="" class="img-fluid">
+                    </div>
+                    <div class="reviewer-info">
+                        <h3>Shwan Pull</h3>
+                        <h5>Traveller</h5>
+                        <p>Fusce aliquam luctus est, eget tincidunt velit scelerisque rhoncus. Aliquam lacinia ipsum ornare, porttitor risus nec, 
+                            mattis mauris. </p>
+                    </div>
+                </div>
+                <div class="review-card ">
+                    <div class="reviewer-img">
+                        <img src="assets/images/reviewer-1.png" alt="" class="img-fluid">
+                    </div>
+                    <div class="reviewer-info">
+                        <h3>Dina Jems</h3>
+                        <h5>Traveller</h5>
+                        <p>Fusce aliquam luctus est, eget tincidunt velit scelerisque rhoncus. Aliquam lacinia ipsum ornare, porttitor risus nec, 
+                            mattis mauris. </p>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="reviewer-img">
+                        <img src="assets/images/reviewer-2.png" alt="" class="img-fluid">
+                    </div>
+                    <div class="reviewer-info">
+                        <h3>Jahid Hassan</h3>
+                        <h5>Traveller</h5>
+                        <p>Fusce aliquam luctus est, eget tincidunt velit scelerisque rhoncus. Aliquam lacinia ipsum ornare, porttitor risus nec, 
+                            mattis mauris. </p>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="reviewer-img">
+                        <img src="assets/images/reviewer-3.png" alt="" class="img-fluid">
+                    </div>
+                    <div class="reviewer-info">
+                        <h3>Shwan Pull</h3>
+                        <h5>Traveller</h5>
+                        <p>Fusce aliquam luctus est, eget tincidunt velit scelerisque rhoncus. Aliquam lacinia ipsum ornare, porttitor risus nec, 
+                            mattis mauris. </p>
+                    </div>
+                </div>
+                <div class="review-card ">
+                    <div class="reviewer-img">
+                        <img src="assets/images/reviewer-1.png" alt="" class="img-fluid">
+                    </div>
+                    <div class="reviewer-info">
+                        <h3>Dina Jems</h3>
+                        <h5>Traveller</h5>
+                        <p>Fusce aliquam luctus est, eget tincidunt velit scelerisque rhoncus. Aliquam lacinia ipsum ornare, porttitor risus nec, 
+                            mattis mauris. </p>
+                    </div>
+                </div>
+            </div> 
+        </div>
+    </div>
+    <!-- Review area end -->
+
+<!-- Before You Travel Section Start -->
+<div class="before-travel-area p-80 mt-100 mb-100" style="background-image: url('assets/images/why-bg.png')" >
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-12 col-md-12 col-sm-12">
+                <div class="section-head pb-30">
+                    <h5>Travel Smart</h5>
+                    <h2>Before You Travel</h2>
+                </div>
+            </div>
+        </div>
+        <div class="row">
+            <!-- Card 1: Visa Requirements -->
+            <div class="col-lg-3 col-md-6 col-sm-6 wow fadeInUp animated" data-wow-duration="1500ms" data-wow-delay="0ms">
+                <div class="before-travel-card mt-30">
+                    <div class="travel-icon">
+                        <i class="bx bx-id-card"></i>
+                    </div>
+                    <h5>Visa Requirements</h5>
+                    <ul>
+                        <li>Check destination visa rules</li>
+                        <li>Passport valid 6+ months</li>
+                        <li>Prepare required documents</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Card 2: Best Months to Visit -->
+            <div class="col-lg-3 col-md-6 col-sm-6 wow fadeInUp animated" data-wow-duration="1500ms" data-wow-delay="200ms">
+                <div class="before-travel-card mt-30">
+                    <div class="travel-icon">
+                        <i class="bx bx-calendar-event"></i>
+                    </div>
+                    <h5>Best Months to Visit</h5>
+                    <ul>
+                        <li>Europe: April–June & Sep</li>
+                        <li>Dubai: October–March</li>
+                        <li>Maldives: December–April</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Card 3: Safety Tips -->
+            <div class="col-lg-3 col-md-6 col-sm-6 wow fadeInUp animated" data-wow-duration="1500ms" data-wow-delay="400ms">
+                <div class="before-travel-card mt-30">
+                    <div class="travel-icon">
+                        <i class="bx bx-shield-alt-2"></i>
+                    </div>
+                    <h5>Safety Tips</h5>
+                    <ul>
+                        <li>Keep digital document copies</li>
+                        <li>Use official taxis / Uber</li>
+                        <li>Check local rules & customs</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Card 4: Budget Guide -->
+            <div class="col-lg-3 col-md-6 col-sm-6 wow fadeInUp animated" data-wow-duration="1500ms" data-wow-delay="600ms">
+                <div class="before-travel-card mt-30">
+                    <div class="travel-icon">
+                        <i class="bx bx-wallet-alt"></i>
+                    </div>
+                    <h5>Budget Guide</h5>
+                    <ul>
+                        <li>Daily Budget: $60–120</li>
+                        <li>Covers food & transport</li>
+                        <li>Avoid tourist trap prices</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+ 
+        <!-- Footer start -->
+  <div class="footer-area mt-120" >
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-5 col-md-4">
+                <div class="footer-info">
+                    <div class="footer-logo">
+                        <img src="assets/images/logo-2.png" alt="" class="img-fluid">
+                    </div>
+                    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Aliquid maxime aut ut voluptate
+                        dolorum nisi ducimus ratione</p>
+                    <div class="footer-social-icons">
+                        <h5>Follow Us:</h5>
+                        <ul>
+                            <li><a href=""><i class='bx bxl-facebook'></i></a></li>
+                            <li><a href=""><i class='bx bxl-instagram'></i></a></li>
+                            <li><a href=""><i class='bx bxl-twitter'></i></a></li>
+                            <li><a href=""><i class='bx bxl-dribbble'></i></a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-5 col-md-4">
+                <div class="footer-contact">
+                    <h5>Contact us</h5>
+                    <div class="contact-box">
+                        <span><i class="bx bx-phone"></i></span>
+                        <div>
+                            <a href="">+01852-1265122</a>
+                            <a href="">+01852-1265122</a>
+                        </div>
+                    </div>
+                    <div class="contact-box">
+                        <span><i class="bx bx-mail-send"></i></span>
+                        <div>
+                            <a href=""><span>info.example@mail.ru</span></a>
+                            <a href=""><span>info.example@gmail.com</span></a>
+                        </div>
+                    </div>
+                    <div class="contact-box">
+                        <span><i class="bx bx-location-plus"></i></span>
+                        <div>
+                            <a href="">2752 Willison Street <br>
+                                Eagan, United State</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-2 col-md-4">
+                <div class="footer-contact">
+                    <h5>Support</h5>
+                    <div class="category-list">
+                        <ul>
+                            <li><a href="contact.html">Contact us</a></li>
+                            <li><a href="about.html">About us</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-lg-12">
+                <div class="copyrigth-area">
+                    <p>Copyright 2025 <a href="#">TourX</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+    <!-- Footer end -->
+
+    <!--Javascript -->
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="assets/js/jquery-3.6.0.min.js"></script>
+    <script src="assets/js/owl.carousel.min.js"></script>
+    <script src="assets/js/bootstrap.min.js"></script>
+    <script src="assets/js/jquery-ui.min.js"></script>
+    <script src="assets/js/jquery.magnific-popup.min.js"></script>
+    <script src="assets/js/wow.min.js"></script>
+    <script src="assets/js/typed.js"></script>
+
+    <!-- Custom JavaScript -->
+     <script src="js/config.js"></script>
+<script src="js/pagination.js"></script>
+    <script src="assets/js/main2.js"></script>
+    <script defer src="https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015" integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ==" data-cf-beacon='{"version":"2024.11.0","token":"70834e4b23964a2eaf7cf4ec0e5e9a84","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+    <script src="assets/js/tour-data.js"></script>
+    <script src="assets/js/search-functionality.js"></script>
+</body>
+</html>

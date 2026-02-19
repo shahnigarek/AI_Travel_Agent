@@ -1,0 +1,564 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <title>TourX - Tours and Travel HTML Template</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">
+    <link rel="stylesheet" href="assets/css/detstyle.css">
+
+</head>
+
+<body>
+    <!-- Loading Overlay -->
+    <div class="loading-overlay" id="loadingOverlay">
+        <div class="loading-spinner"></div>
+        <div class="loading-text">Generating package details with AI...</div>
+    </div>
+    <!--Topbar start-->
+    <div class="topbar-area">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 col-md-6">
+                    <div class="topbar-contact">
+                        <ul>
+                            <li><i class='bx bxs-phone'></i><a href="">+1 763-227-5032</a></li>
+                            <li><i class='bx bxs-envelope'></i><a href="">info.example@gmail.com</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-6 col-md-6" style="place-items:flex-end;">
+                    <div class="topbar-social ">
+                        <ul>
+                            <li><a href="https://instagram.com"><i class='bx bxl-instagram'></i></a></li>
+                            <li><a href="https://facebook.com"><i class='bx bxl-facebook'></i></a></li>
+                            <li><a href="https://twitter.com"><i class='bx bxl-twitter'></i></a></li>
+                            <li><a href="https://whatsapp.com"><i class='bx bxl-whatsapp'></i></a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--Topbar end-->
+    <!-- Navbar start -->
+    <header>
+        <div class="header-area">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-4 col-md-12">
+                        <div class="navbar-wrap">
+                            <div class="logo">
+                                <a href="home.html">
+                                    <img src="assets/images/logo2.png" alt="">
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-8 col-md-10">
+                        <nav class="main-nav ">
+                            <ul>
+                                <li>
+                                    <a href="home.html">Home</a>
+                                </li>
+                                <li><a href="destinations.html">Destinations</a></li>
+                                <li><a href="about.html">About us</a></li>
+                                <li><a href="contact.html">Contact Us</a></li>
+                            </ul>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- Navbar end -->
+    <!--breadcrumb start-->
+    <div class="breadcrumb"
+        style="background-image: linear-gradient(rgba(0, 0, 0, 0.65) 100%, rgba(0, 0, 0, 0.65) 100%), url(assets/images/breadcrumb-bg.png); background-size: cover;">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12 col-md-12 col-sm-12">
+                    <div class="breadcrumb-wrap">
+                        <h2>Tour Package Details</h2>
+                        <ul class="breadcrumb-links">
+                            <li>
+                                <a href="home.html">Home</a>
+                                <i class="bx bx-chevron-right"></i>
+                            </li>
+                            <li>Package Details</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--breadcrumb end -->
+    <!--package start -->
+
+
+    <div class="package-details-part">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8">
+                    <div class="package-details">
+                        <div class="package-thumb">
+                            <img id="packageImage" src="assets/images/pd-thumb.png" alt="">
+                        </div>
+                        <div class="package-header">
+                            <div class="package-title">
+                                <h3 id="packageTitle">Loading...</h3>
+                                <strong><i class="bx bx-map-pin"></i>
+                                    <span id="packageDestination">Loading...</span>
+                                </strong>
+                            </div>
+                            <div class="pd-review">
+                                <p id="ratingLabel">Excellent</p>
+                                <ul id="starRating">
+                                    <li><i class='bx bxs-star'></i></li>
+                                    <li><i class='bx bxs-star'></i></li>
+                                    <li><i class='bx bxs-star'></i></li>
+                                    <li><i class='bx bxs-star'></i></li>
+                                    <li><i class='bx bx-star'></i></li>
+                                </ul>
+                                <p id="reviewCount">800 Review</p>
+                            </div>
+                        </div>
+                        <div class="p-short-info">
+                            <div class="single-info">
+                                <i class="bx bx-time"></i>
+                                <div class="info-texts">
+                                    <strong>Duration</strong>
+                                    <p id="durationType">Daily Tour</p>
+                                </div>
+                            </div>
+                            <div class="single-info">
+                                <i class="bx bx-walk"></i>
+                                <div class="info-texts">
+                                    <strong>Tour Type</strong>
+                                    <p id="tourDuration">Loading...</p>
+                                </div>
+                            </div>
+                            <div class="single-info">
+                                <i class="bx bx-group"></i>
+                                <div class="info-texts">
+                                    <strong>Group Size</strong>
+                                    <p id="groupSize">30 People</p>
+                                </div>
+                            </div>
+                            <div class="single-info">
+                                <i class="bx bx-globe"></i>
+                                <div class="info-texts">
+                                    <strong>Languages</strong>
+                                    <p id="languages">Any Language</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="package-tab">
+                            <ul class="nav nav-pills" id="pills-tab" role="tablist">
+                                <li class="nav-item" role="presentation">
+                                    <button class="nav-link active" id="pills-home-tab" data-bs-toggle="pill"
+                                        data-bs-target="#pills-home" type="button" role="tab" aria-controls="pills-home"
+                                        aria-selected="true"><i class="bx bx-info-circle"></i>
+                                        Information</button>
+                                </li>
+                                <li class="nav-item" role="presentation">
+                                    <button class="nav-link" id="pills-profile-tab" data-bs-toggle="pill"
+                                        data-bs-target="#pills-profile" type="button" role="tab"
+                                        aria-controls="pills-profile" aria-selected="false"><i
+                                            class="bx bx-clipboard"></i>
+                                        Travel Plan</button>
+                                </li>
+                                <li class="nav-item" role="presentation">
+                                    <button class="nav-link" id="pills-contact-tab" data-bs-toggle="pill"
+                                        data-bs-target="#pills-contact" type="button" role="tab"
+                                        aria-controls="pills-contact" aria-selected="false"> <i
+                                            class="bx bx-map"></i>
+                                        Map</button>
+                                </li>
+                            </ul>
+                            <div class="tab-content p-tab-content" id="pills-tabContent">
+                                <div class="tab-pane fade show active" id="pills-home" role="tabpanel"
+                                    aria-labelledby="pills-home-tab">
+                                    <div class="row">
+                                        <div class="col-lg-12">
+                                            <div class="tab-content-1">
+                                                <div class="p-overview" style="padding-bottom: 30px;">
+                                                    <h5>Overview</h5>
+                                                    <p id="overviewText">Loading overview...</p>
+                                                </div>
+
+                                                <div class="p-details-table">
+                                                    <table class="table caption-top">
+                                                        <tbody id="detailsTableBody">
+                                                        </tbody>
+                                                    </table>
+                                                </div>
+                                                <div class="p-rationg">
+                                                    <h5>Rating</h5>
+                                                    <div class="rating-card">
+                                                        <div class="r-card-avarag">
+                                                            <h2 id="overallRating">4.9</h2>
+                                                            <h5 id="overallRatingLabel">Excellent</h5>
+                                                        </div>
+                                                        <div class="r-card-info">
+                                                            <ul id="categoryRatings">
+                                                            </ul>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="p-review">
+                                                    <ul>
+
+                                                    </ul>
+                                                </div>
+                                                <div class="p-review-input">
+                                                    <form>
+                                                        <h5>Leave Your Comment</h5>
+                                                        <div class="row">
+                                                            <div class="col-lg-6">
+                                                                <input type="text" placeholder="Your Full Name">
+                                                            </div>
+                                                            <div class="col-lg-6">
+                                                                <input type="text" placeholder="Your Email">
+                                                            </div>
+                                                            <div class="col-lg-12">
+                                                                <input type="text" placeholder="Tour Type">
+                                                            </div>
+                                                            <div class="col-lg-12">
+                                                                <textarea cols="30" rows="7"
+                                                                    placeholder="Write Message"></textarea>
+                                                            </div>
+
+                                                            <div class="col-lg-12">
+                                                                <ul class="input-rating">
+                                                                    <li><i class='bx bx-star'></i></li>
+                                                                    <li><i class='bx bx-star'></i></li>
+                                                                    <li><i class='bx bx-star'></i></li>
+                                                                    <li><i class='bx bx-star'></i></li>
+                                                                    <li><i class='bx bx-star'></i></li>
+                                                                </ul>
+                                                                <input type="submit" value="Submit Now">
+                                                            </div>
+                                                        </div>
+                                                    </form>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="tab-pane fade" id="pills-profile" role="tabpanel"
+                                    aria-labelledby="pills-profile-tab">
+                                    <div class="tab-content-2">
+                                        <div class="row">
+                                            <div class="col-lg-12">
+                                                <div class="p-timeline-overview">
+                                                    <h5>Overview</h5>
+                                                    <p id="travelPlanOverview">Loading travel plan...</p>
+                                                </div>
+                                                <ul class="p-timeline" id="itineraryTimeline">
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="tab-pane fade" id="pills-contact" role="tabpanel"
+                                    aria-labelledby="pills-contact-tab">
+                                    <div class="tab-content-3">
+                                        <div id="map"
+                                            style="height: 500px; width: 100%; border-radius: 8px; margin-top: 20px;">
+                                        </div>
+                                        <p style="font-size: 12px; color: #666; margin-top: 10px; text-align: center;">
+                                            Click markers to view day-by-day highlights
+                                        </p>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="package-d-sidebar">
+                        <div class="row">
+                            <div class="col-lg-12 col-md-6">
+                                <div class="p-sidebar-form" id="bookingFormSection">
+                                    <form>
+                                        <h5 class="package-d-head">Book This Package</h5>
+                                        <div class="row">
+                                            <div class="col-lg-12">
+                                                <input type="text" placeholder="Your Full Name">
+                                            </div>
+                                            <div class="col-lg-12">
+                                                <input type="email" placeholder="Your Email">
+                                            </div>
+                                            <div class="col-lg-12">
+                                                <input type="tel" placeholder="Phone">
+                                            </div>
+                                            <div class="col-lg-12">
+                                                <select class="form-select" aria-label="Default select example">
+                                                    <option selected>Tickets Type</option>
+                                                    <option value="1">Travel With Bus</option>
+                                                    <option value="2">Travel With Plane</option>
+                                                </select>
+                                            </div>
+                                            <div class="col-lg-6">
+                                                <select class="form-select" aria-label="Default select example">
+                                                    <option selected>Adult</option>
+                                                    <option value="1">1</option>
+                                                    <option value="2">2</option>
+                                                    <option value="3">3</option>
+                                                </select>
+                                            </div>
+                                            <div class="col-lg-6">
+                                                <select class="form-select" aria-label="Default select example">
+                                                    <option selected>Child</option>
+                                                    <option value="1">1</option>
+                                                    <option value="2">2</option>
+                                                    <option value="3">3</option>
+                                                </select>
+                                            </div>
+                                            <div class="col-lg-12">
+                                                <div class="calendar-input">
+                                                    <input type="date" name="check-in" class="input-field check-in">
+                                                    <i class="bx bx-calendar"></i>
+                                                </div>
+                                            </div>
+                                            <div class="col-lg-12">
+                                                <textarea cols="30" rows="7" placeholder="Message"></textarea>
+                                            </div>
+                                            <div class="col-lg-12">
+                                                <div id="priceBox" style="padding: 12px; background:#f1f9ff; border:1px solid #cfe7ff;
+               margin-bottom: 15px; font-weight: 600; font-size: 18px;">
+                                                    Total Price: $0
+                                                </div>
+                                            </div>
+                                            <div class="col-lg-12">
+                                                <input type="submit" value="Book Now">
+                                            </div>
+                                        </div>
+                                    </form>
+                                </div>
+                            </div>
+
+                            <div class="col-lg-12 col-md-6">
+                                <div class="p-sidebar-cards" style="margin-top: 40px;">
+                                    <h5 class="package-d-head">Popular Packages</h5>
+
+                                    <ul class="package-cards">
+
+                                        <li class="package-card-sm" data-id="2">
+                                            <div class="p-sm-img">
+                                                <img src="assets/images/p-sm-1.png" alt="">
+                                            </div>
+                                            <div class="package-info">
+                                                <div class="package-date-sm">
+                                                    <strong><i class="bx bx-calendar"></i>5 Days/6 night</strong>
+                                                </div>
+                                                <h3><i class="bx bx-map-pin"></i>
+                                                    <a>Lake Garda</a>
+                                                </h3>
+                                                <h5><span>$180</span>/ Per Person</h5>
+                                            </div>
+                                        </li>
+
+                                        <li class="package-card-sm" data-id="1">
+                                            <div class="p-sm-img">
+                                                <img src="assets/images/p-sm-4.png" alt="">
+                                            </div>
+                                            <div class="package-info">
+                                                <div class="package-date-sm">
+                                                    <strong><i class="bx bx-calendar"></i>5 Days/6 night</strong>
+                                                </div>
+                                                <h3><i class="bx bx-map-pin"></i>
+                                                    <a>Paris Hill Tour</a>
+                                                </h3>
+                                                <h5><span>$180</span>/ Per Person</h5>
+                                            </div>
+                                        </li>
+
+                                        <li class="package-card-sm" data-id="4">
+                                            <div class="p-sm-img">
+                                                <img src="assets/images/p-sm-2.png" alt="">
+                                            </div>
+                                            <div class="package-info">
+                                                <div class="package-date-sm">
+                                                    <strong><i class="bx bx-calendar"></i>5 Days/6 night</strong>
+                                                </div>
+                                                <h3><i class="bx bx-map-pin"></i>
+                                                    <a>Amalfi Costa</a>
+                                                </h3>
+                                                <h5><span>$180</span>/ Per Person</h5>
+                                            </div>
+                                        </li>
+
+                                        <li class="package-card-sm" data-id="3">
+                                            <div class="p-sm-img">
+                                                <img src="assets/images/p-sm-3.png" alt="">
+                                            </div>
+                                            <div class="package-info">
+                                                <div class="package-date-sm">
+                                                    <strong><i class="bx bx-calendar"></i>5 Days/6 night</strong>
+                                                </div>
+                                                <h3><i class="bx bx-map-pin"></i>
+                                                    <a>Mount Etna</a>
+                                                </h3>
+                                                <h5><span>$180</span>/ Per Person</h5>
+                                            </div>
+                                        </li>
+
+                                        <li class="package-card-sm" data-id="5">
+                                            <div class="p-sm-img">
+                                                <img src="assets/images/p-sm-4.png" alt="">
+                                            </div>
+                                            <div class="package-info">
+                                                <div class="package-date-sm">
+                                                    <strong><i class="bx bx-calendar"></i>5 Days/6 night</strong>
+                                                </div>
+                                                <h3><i class="bx bx-map-pin"></i>
+                                                    <a>French Riviera</a>
+                                                </h3>
+                                                <h5><span>$180</span>/ Per Person</h5>
+                                            </div>
+                                        </li>
+
+                                    </ul>
+
+
+                                </div>
+                            </div>
+
+                            <div class="col-lg-12 col-md-6">
+                                <div class="p-sidebar-banner" style="margin-top: 40px;">
+                                    <img src="assets/images/sidebar-banner.png" alt="" class="img-fluid">
+                                    <div class="sidebar-banner-overlay">
+                                        <div class="overlay-content">
+                                            <h3>Get 50% Off
+                                                In Dubai Tour</h3>
+                                            <div class="sidebar-banner-btn">
+                                                <a href="#bookingFormSection">Book Now</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--package end -->
+
+    <!-- Footer start -->
+    <div class="footer-area">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-5 col-md-4">
+                    <div class="footer-info">
+                        <div class="footer-logo">
+                            <img src="assets/images/logo-2.png" alt="" class="img-fluid">
+                        </div>
+                        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Aliquid maxime aut ut voluptate
+                            dolorum nisi ducimus ratione</p>
+                        <div class="footer-social-icons">
+                            <h5>Follow Us:</h5>
+                            <ul>
+                                <li><a href=""><i class='bx bxl-facebook'></i></a></li>
+                                <li><a href=""><i class='bx bxl-instagram'></i></a></li>
+                                <li><a href=""><i class='bx bxl-twitter'></i></a></li>
+                                <li><a href=""><i class='bx bxl-dribbble'></i></a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-5 col-md-4">
+                    <div class="footer-contact">
+                        <h5>Contact us</h5>
+                        <div class="contact-box">
+                            <span><i class="bx bx-phone"></i></span>
+                            <div>
+                                <a href="">+01852-1265122</a>
+                                <a href="">+01852-1265122</a>
+                            </div>
+                        </div>
+                        <div class="contact-box">
+                            <span><i class="bx bx-mail-send"></i></span>
+                            <div>
+                                <a href=""><span>info.example@mail.ru</span></a>
+                                <a href=""><span>info.example@gmail.com</span></a>
+                            </div>
+                        </div>
+                        <div class="contact-box">
+                            <span><i class="bx bx-location-plus"></i></span>
+                            <div>
+                                <a href="">2752 Willison Street <br>
+                                    Eagan, United State</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-4">
+                    <div class="footer-contact">
+                        <h5>Support</h5>
+                        <div class="category-list">
+                            <ul>
+                                <li><a href="contact.html">Contact us</a></li>
+                                <li><a href="about.html">About us</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="copyrigth-area">
+                        <p>Copyright 2025 <a href="#">TourX</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Footer end -->
+
+    <div class="booking-modal-overlay" id="bookingSuccessModal">
+        <div class="booking-modal-content">
+            <div class="success-icon">
+                <i class='bx bx-check'></i>
+            </div>
+            <h3>Booking Confirmed!</h3>
+            <p>Your tour package has been successfully booked.</p>
+
+            <div class="booking-details-box" id="bookingDetailsBox">
+            </div>
+
+            <p class="email-status-message" style="font-size: 14px; color: #666;">A confirmation email has been sent to
+                your email address.</p>
+
+            <button class="modal-close-btn" onclick="closeBookingModal()">Close</button>
+        </div>
+    </div>
+
+    <!-- 1. jQuery -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <!-- 2. jQuery UI -->
+    <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
+
+    <!-- 3. other scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- 4. custom scripts -->
+     <script src="js/config.js"></script>
+    <script src="assets/js/packages-data.js"></script>
+    <script src="assets/js/ai-content-generator.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+</body>
+
+</html>
